@@ -1,5 +1,25 @@
 [
   {
+    "name": "Aksun",
+    "appid": "3129360",
+    "downloads": 0
+  },
+  {
+    "name": "Escape Academy 2: Back 2 School",
+    "appid": "3296060",
+    "downloads": 0
+  },
+  {
+    "name": "SOMBRAS: negative frames",
+    "appid": "4553370",
+    "downloads": 0
+  },
+  {
+    "name": "Arcane Abyss",
+    "appid": "4966990",
+    "downloads": 0
+  },
+  {
     "name": "Metro Anomaly",
     "appid": "4612650",
     "downloads": 3
@@ -7,17 +27,17 @@
   {
     "name": "Warhammer 40,000: Dawn of War IV",
     "appid": "2272360",
-    "downloads": 35
+    "downloads": 33
   },
   {
     "name": "Edge of Memories",
     "appid": "2738170",
-    "downloads": 14
+    "downloads": 15
   },
   {
     "name": "Dinghai: The Ocean Pillar",
     "appid": "4542740",
-    "downloads": 10
+    "downloads": 11
   },
   {
     "name": "The False Alice -Retold Tale-",
@@ -42,7 +62,7 @@
   {
     "name": "Perished Truth",
     "appid": "4152560",
-    "downloads": 5
+    "downloads": 6
   },
   {
     "name": "Football Academy Simulator",
@@ -62,7 +82,7 @@
   {
     "name": "Farm Saga",
     "appid": "5146640",
-    "downloads": 19
+    "downloads": 20
   },
   {
     "name": "Book Nook",
@@ -147,7 +167,7 @@
   {
     "name": "Orion Blue",
     "appid": "4264000",
-    "downloads": 18
+    "downloads": 19
   },
   {
     "name": "Bow Down & Eyes up",
@@ -197,7 +217,7 @@
   {
     "name": "Punch The Walls",
     "appid": "5455340",
-    "downloads": 24
+    "downloads": 25
   },
   {
     "name": "Me and You",
@@ -342,7 +362,7 @@
   {
     "name": "Casualties: Unknown",
     "appid": "4576490",
-    "downloads": 3
+    "downloads": 4
   },
   {
     "name": "Flick",
@@ -472,7 +492,7 @@
   {
     "name": "Ritual : House Sitting",
     "appid": "5041260",
-    "downloads": 21
+    "downloads": 22
   },
   {
     "name": "System Arrival",
@@ -522,7 +542,7 @@
   {
     "name": "Dolly's Breeding Party",
     "appid": "4616530",
-    "downloads": 61
+    "downloads": 63
   },
   {
     "name": "Grandma Left Me A Building",
@@ -562,7 +582,7 @@
   {
     "name": "Trees Hate You",
     "appid": "4171850",
-    "downloads": 23
+    "downloads": 24
   },
   {
     "name": "Cash is King! Business Simulator",
@@ -737,7 +757,7 @@
   {
     "name": "Party Animals",
     "appid": "1260320",
-    "downloads": 156
+    "downloads": 157
   },
   {
     "name": "Booster Pack Heroes",
@@ -887,7 +907,7 @@
   {
     "name": "Rip It! Card Collector",
     "appid": "5088440",
-    "downloads": 44
+    "downloads": 45
   },
   {
     "name": "The Walking Dead: Streets of Survival",
@@ -1132,7 +1152,7 @@
   {
     "name": "STAR WARS: Galactic Racer™",
     "appid": "4078430",
-    "downloads": 73
+    "downloads": 74
   },
   {
     "name": "Probably Stolen",
@@ -1512,7 +1532,7 @@
   {
     "name": "over the hill",
     "appid": "2929250",
-    "downloads": 72
+    "downloads": 73
   },
   {
     "name": "PGA TOUR 2K25",
@@ -3197,7 +3217,7 @@
   {
     "name": "Call of Duty®",
     "appid": "1938090",
-    "downloads": 2177
+    "downloads": 2178
   },
   {
     "name": "Wanderburg",
@@ -6942,7 +6962,7 @@
   {
     "name": "007 First Light",
     "appid": "3768760",
-    "downloads": 4035
+    "downloads": 4038
   },
   {
     "name": "Black Hole Fishing",
@@ -7232,7 +7252,7 @@
   {
     "name": "Forza Horizon 6",
     "appid": "2483190",
-    "downloads": 5364
+    "downloads": 5365
   },
   {
     "name": "Before Closure",
@@ -9132,7 +9152,7 @@
   {
     "name": "Starship Troopers: Ultimate Bug War!",
     "appid": "2321780",
-    "downloads": 7
+    "downloads": 8
   },
   {
     "name": "Bio Goddess: Doomsday Begins",
@@ -11847,7 +11867,7 @@
   {
     "name": "NTRaholic",
     "appid": "3412290",
-    "downloads": 57
+    "downloads": 58
   },
   {
     "name": "TORMENTOR",
@@ -12667,7 +12687,7 @@
   {
     "name": "IT Specialist Simulator",
     "appid": "3266090",
-    "downloads": 23
+    "downloads": 24
   },
   {
     "name": "Cricket 26 - The Official Game of the Ashes",
@@ -13742,7 +13762,7 @@
   {
     "name": "Snow x Hime",
     "appid": "3771570",
-    "downloads": 27
+    "downloads": 28
   },
   {
     "name": "Backseat Drivers",
@@ -14412,7 +14432,7 @@
   {
     "name": "SILENT HILL f",
     "appid": "2947440",
-    "downloads": 664
+    "downloads": 665
   },
   {
     "name": "Diner Bros 2",
@@ -14677,7 +14697,7 @@
   {
     "name": "Borderlands® 4",
     "appid": "1285190",
-    "downloads": 312
+    "downloads": 313
   },
   {
     "name": "Star Fire: Eternal Cycle",
@@ -15247,7 +15267,7 @@
   {
     "name": "Lost Soul Aside™",
     "appid": "3378960",
-    "downloads": 276
+    "downloads": 277
   },
   {
     "name": "Star Overdrive",
@@ -17832,7 +17852,7 @@
   {
     "name": "Wandering Sword",
     "appid": "1876890",
-    "downloads": 44
+    "downloads": 45
   },
   {
     "name": "東方苦粗芸物語 Touhou KSG Story",
@@ -19177,7 +19197,7 @@
   {
     "name": "鬼谷八荒 Tale of Immortal",
     "appid": "1468810",
-    "downloads": 122
+    "downloads": 123
   },
   {
     "name": "Platform 8",
@@ -44642,7 +44662,7 @@
   {
     "name": "The Sims™ 4",
     "appid": "1222670",
-    "downloads": 577
+    "downloads": 578
   },
   {
     "name": "The Enchanted Cave 2",
@@ -46392,7 +46412,7 @@
   {
     "name": "The Dark Pictures Anthology: The Devil in Me - Friend's Pass",
     "appid": "2285890",
-    "downloads": 7
+    "downloads": 8
   },
   {
     "name": "Truck Driver",
@@ -54572,7 +54592,7 @@
   {
     "name": "Split Fiction",
     "appid": "2001120",
-    "downloads": 486
+    "downloads": 487
   },
   {
     "name": "Speed Up",
@@ -56177,7 +56197,7 @@
   {
     "name": "TEKKEN 8",
     "appid": "1778820",
-    "downloads": 2326
+    "downloads": 2327
   },
   {
     "name": "Star Advent",
@@ -75262,7 +75282,7 @@
   {
     "name": "Black Myth: Wukong",
     "appid": "2358720",
-    "downloads": 2327
+    "downloads": 2328
   },
   {
     "name": "Battle Mages: Sign of Darkness",
@@ -80287,7 +80307,7 @@
   {
     "name": "Carnal Instinct",
     "appid": "1495320",
-    "downloads": 15
+    "downloads": 16
   },
   {
     "name": "Caveman Craig",
@@ -81607,7 +81627,7 @@
   {
     "name": "Call of Duty 4: Modern Warfare (2007)",
     "appid": "7940",
-    "downloads": 87
+    "downloads": 88
   },
   {
     "name": "CARNAGE OFFERING",
@@ -85017,7 +85037,7 @@
   {
     "name": "Days Gone",
     "appid": "1259420",
-    "downloads": 446
+    "downloads": 447
   },
   {
     "name": "Claire",
@@ -88102,7 +88122,7 @@
   {
     "name": "Darkest Dungeon® II",
     "appid": "1940340",
-    "downloads": 17
+    "downloads": 18
   },
   {
     "name": "Criminal Attraction",
@@ -89812,7 +89832,7 @@
   {
     "name": "Cyberpunk 2077",
     "appid": "1091500",
-    "downloads": 1916
+    "downloads": 1918
   },
   {
     "name": "Cobalt Core",
@@ -103927,7 +103947,7 @@
   {
     "name": "Ghost of Tsushima DIRECTOR'S CUT",
     "appid": "2215430",
-    "downloads": 1882
+    "downloads": 1884
   },
   {
     "name": "GLASS - Frina",
@@ -108107,7 +108127,7 @@
   {
     "name": "Euro Truck Simulator 2",
     "appid": "227300",
-    "downloads": 509
+    "downloads": 510
   },
   {
     "name": "Fairy Tale Mysteries 2: The Beanstalk",
@@ -109572,7 +109592,7 @@
   {
     "name": "Go-Go Town!",
     "appid": "2195120",
-    "downloads": 40
+    "downloads": 41
   },
   {
     "name": "Hurtworld",
@@ -111742,7 +111762,7 @@
   {
     "name": "God of War Ragnarök",
     "appid": "2322010",
-    "downloads": 1960
+    "downloads": 1962
   },
   {
     "name": "Hacker Simulator",
@@ -116262,7 +116282,7 @@
   {
     "name": "Grim Dawn",
     "appid": "219990",
-    "downloads": 37
+    "downloads": 38
   },
   {
     "name": "Hot Springs Story",
@@ -116947,7 +116967,7 @@
   {
     "name": "God of War",
     "appid": "1593500",
-    "downloads": 837
+    "downloads": 838
   },
   {
     "name": "Hill Climb",
@@ -118137,7 +118157,7 @@
   {
     "name": "Grand Theft Auto V Legacy",
     "appid": "271590",
-    "downloads": 471
+    "downloads": 472
   },
   {
     "name": "Hentai Shooter 3D: Christmas Party",
@@ -121612,7 +121632,7 @@
   {
     "name": "Martha Is Dead",
     "appid": "515960",
-    "downloads": 3
+    "downloads": 4
   },
   {
     "name": "Magicka",
@@ -123717,7 +123737,7 @@
   {
     "name": "Marvel’s Spider-Man Remastered",
     "appid": "1817070",
-    "downloads": 1322
+    "downloads": 1323
   },
   {
     "name": "IMAZE.EXE 2",
@@ -128262,7 +128282,7 @@
   {
     "name": "Marvel's Spider-Man 2",
     "appid": "2651280",
-    "downloads": 2996
+    "downloads": 2997
   },
   {
     "name": "Lord of the Click 3",
@@ -144977,7 +144997,7 @@
   {
     "name": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
     "appid": "1020790",
-    "downloads": 582
+    "downloads": 583
   },
   {
     "name": "Nerobi",
@@ -160537,7 +160557,7 @@
   {
     "name": "Sekiro™: Shadows Die Twice",
     "appid": "814380",
-    "downloads": 539
+    "downloads": 540
   },
   {
     "name": "Seven Bullets Zombie Apocalypse",
@@ -162277,7 +162297,7 @@
   {
     "name": "STAR WARS™ Battlefront™ II",
     "appid": "1237950",
-    "downloads": 57
+    "downloads": 58
   },
   {
     "name": "Sam & Max 302: The Tomb of Sammun-Mak",
@@ -163227,7 +163247,7 @@
   {
     "name": "STAR WARS™ Battlefront™",
     "appid": "1237980",
-    "downloads": 31
+    "downloads": 32
   },
   {
     "name": "SWINE HD Remaster",
