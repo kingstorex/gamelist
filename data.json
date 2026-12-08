@@ -1,58 +1,93 @@
 [
   {
+    "name": "The Journey Home",
+    "appid": "2600820",
+    "downloads": 0
+  },
+  {
+    "name": "Isekai Parlor Simulator Gold",
+    "appid": "4265000",
+    "downloads": 0
+  },
+  {
+    "name": "Lost Camp",
+    "appid": "4476390",
+    "downloads": 0
+  },
+  {
+    "name": "Quiet Bloom",
+    "appid": "5282710",
+    "downloads": 0
+  },
+  {
+    "name": "veadotube",
+    "appid": "4544470",
+    "downloads": 0
+  },
+  {
+    "name": "Streetwalker Life!",
+    "appid": "4974650",
+    "downloads": 1
+  },
+  {
+    "name": "废土小饭馆",
+    "appid": "5234350",
+    "downloads": 1
+  },
+  {
     "name": "Brick Buddies",
     "appid": "4901540",
-    "downloads": 3
+    "downloads": 9
   },
   {
     "name": "Night Lab",
     "appid": "5541730",
-    "downloads": 3
+    "downloads": 7
   },
   {
     "name": "Attack on Titan 3 / A.O.T. 3",
     "appid": "2916700",
-    "downloads": 26
+    "downloads": 61
   },
   {
     "name": "Locked in love : The Office",
     "appid": "4507410",
-    "downloads": 6
+    "downloads": 15
   },
   {
     "name": "幸存者笔记",
     "appid": "4354460",
-    "downloads": 4
+    "downloads": 6
   },
   {
     "name": "Love All My Girls",
     "appid": "4553130",
-    "downloads": 4
+    "downloads": 7
   },
   {
     "name": "Dune: Awakening",
     "appid": "1172710",
-    "downloads": 11
+    "downloads": 16
   },
   {
     "name": "ハイシン | Haishin",
     "appid": "5513980",
-    "downloads": 6
+    "downloads": 7
   },
   {
     "name": "Dirt Town",
     "appid": "5275590",
-    "downloads": 11
+    "downloads": 12
   },
   {
     "name": "Quadrillion Carrots",
     "appid": "5152560",
-    "downloads": 8
+    "downloads": 11
   },
   {
     "name": "DinoBones: Tidy Up the Museum",
     "appid": "5064340",
-    "downloads": 3
+    "downloads": 4
   },
   {
     "name": "Fantasy Blacksmith Simulator",
@@ -72,32 +107,32 @@
   {
     "name": "No-good Streamer Mirai-chan! (Now accepting lewd comments",
     "appid": "3591500",
-    "downloads": 16
+    "downloads": 19
   },
   {
     "name": "Bonds of Yachiyo",
     "appid": "2922180",
-    "downloads": 2
+    "downloads": 4
   },
   {
     "name": "Football Story",
     "appid": "757550",
-    "downloads": 9
+    "downloads": 11
   },
   {
     "name": "Dreamfall Chapters",
     "appid": "237850",
-    "downloads": 4
+    "downloads": 5
   },
   {
     "name": "NT Hero - This MILF is My Main Quest",
     "appid": "4093130",
-    "downloads": 17
+    "downloads": 18
   },
   {
     "name": "Heroine's Battle Arena: The Colosseum of Humiliation",
     "appid": "4628830",
-    "downloads": 17
+    "downloads": 18
   },
   {
     "name": "Aksun",
@@ -117,22 +152,22 @@
   {
     "name": "Arcane Abyss",
     "appid": "4966990",
-    "downloads": 6
+    "downloads": 7
   },
   {
     "name": "Metro Anomaly",
     "appid": "4612650",
-    "downloads": 8
+    "downloads": 10
   },
   {
     "name": "Warhammer 40,000: Dawn of War IV",
     "appid": "2272360",
-    "downloads": 61
+    "downloads": 70
   },
   {
     "name": "Edge of Memories",
     "appid": "2738170",
-    "downloads": 25
+    "downloads": 27
   },
   {
     "name": "Dinghai: The Ocean Pillar",
@@ -142,7 +177,7 @@
   {
     "name": "The False Alice -Retold Tale-",
     "appid": "4013270",
-    "downloads": 6
+    "downloads": 7
   },
   {
     "name": "Unfriendly Friend",
@@ -182,7 +217,7 @@
   {
     "name": "Farm Saga",
     "appid": "5146640",
-    "downloads": 33
+    "downloads": 34
   },
   {
     "name": "Book Nook",
@@ -197,7 +232,7 @@
   {
     "name": "Walk Hero",
     "appid": "1970220",
-    "downloads": 8
+    "downloads": 9
   },
   {
     "name": "Blind Descent",
@@ -222,17 +257,17 @@
   {
     "name": "SCRAPSCRAP",
     "appid": "5279840",
-    "downloads": 11
+    "downloads": 12
   },
   {
     "name": "lucky me",
     "appid": "5052710",
-    "downloads": 28
+    "downloads": 31
   },
   {
     "name": "Hela: of Mice & Magic",
     "appid": "3161310",
-    "downloads": 49
+    "downloads": 51
   },
   {
     "name": "クライムライト／CRYMELIGHT",
@@ -267,7 +302,7 @@
   {
     "name": "Orion Blue",
     "appid": "4264000",
-    "downloads": 18
+    "downloads": 19
   },
   {
     "name": "Bow Down & Eyes up",
@@ -317,7 +352,7 @@
   {
     "name": "Punch The Walls",
     "appid": "5455340",
-    "downloads": 27
+    "downloads": 28
   },
   {
     "name": "Me and You",
@@ -342,12 +377,12 @@
   {
     "name": "ワロタ、俺の家のとなり魔王城www",
     "appid": "2860490",
-    "downloads": 8
+    "downloads": 9
   },
   {
     "name": "Sinful States of America",
     "appid": "5484900",
-    "downloads": 105
+    "downloads": 108
   },
   {
     "name": "Mapping Creator",
@@ -372,7 +407,7 @@
   {
     "name": "ATMOSFAR",
     "appid": "1798230",
-    "downloads": 21
+    "downloads": 22
   },
   {
     "name": "Cozy Island",
@@ -412,7 +447,7 @@
   {
     "name": "PC Store Together",
     "appid": "4990940",
-    "downloads": 80
+    "downloads": 82
   },
   {
     "name": "No Asteroids",
@@ -422,7 +457,7 @@
   {
     "name": "One More Lawn",
     "appid": "5378110",
-    "downloads": 37
+    "downloads": 38
   },
   {
     "name": "Car Flipper",
@@ -487,7 +522,7 @@
   {
     "name": "Heatwave: Sam's Stay",
     "appid": "4103530",
-    "downloads": 6
+    "downloads": 7
   },
   {
     "name": "MY WIFE IS A MAID",
@@ -617,7 +652,7 @@
   {
     "name": "Civitas: World Simulator",
     "appid": "4904200",
-    "downloads": 5
+    "downloads": 6
   },
   {
     "name": "开拓物语",
@@ -697,7 +732,7 @@
   {
     "name": "Cucked by My Wife",
     "appid": "4053340",
-    "downloads": 86
+    "downloads": 87
   },
   {
     "name": "Drawquarium",
@@ -742,7 +777,7 @@
   {
     "name": "Dawn of Defense",
     "appid": "2781660",
-    "downloads": 19
+    "downloads": 20
   },
   {
     "name": "Green Again",
@@ -797,7 +832,7 @@
   {
     "name": "The Darkest Files",
     "appid": "2058730",
-    "downloads": 13
+    "downloads": 14
   },
   {
     "name": "Never Sort By Color",
@@ -897,7 +932,7 @@
   {
     "name": "Console Repair Simulator",
     "appid": "5429740",
-    "downloads": 48
+    "downloads": 49
   },
   {
     "name": "TCG Card Market Simulator",
@@ -972,12 +1007,12 @@
   {
     "name": "Blood & Canvas: Bareknuckle Boxing",
     "appid": "4982860",
-    "downloads": 42
+    "downloads": 43
   },
   {
     "name": "Drag'n Wash",
     "appid": "4739660",
-    "downloads": 25
+    "downloads": 27
   },
   {
     "name": "Astra Bestiary",
@@ -1052,7 +1087,7 @@
   {
     "name": "Wheel Make It",
     "appid": "4213320",
-    "downloads": 5
+    "downloads": 6
   },
   {
     "name": "Beat For Speed",
@@ -1107,7 +1142,7 @@
   {
     "name": "極上人妻在我身邊",
     "appid": "4733590",
-    "downloads": 87
+    "downloads": 88
   },
   {
     "name": "Love or Lust Beach Stories",
@@ -1142,7 +1177,7 @@
   {
     "name": "Gagged Love: My Milf Neighbor",
     "appid": "3610830",
-    "downloads": 55
+    "downloads": 56
   },
   {
     "name": "Queen's Domain",
@@ -1232,12 +1267,12 @@
   {
     "name": "Rug Cleaning Simulator",
     "appid": "2710530",
-    "downloads": 51
+    "downloads": 52
   },
   {
     "name": "Phantom Blade Zero",
     "appid": "4115450",
-    "downloads": 1294
+    "downloads": 1300
   },
   {
     "name": "Project Exhibitionist",
@@ -1252,7 +1287,7 @@
   {
     "name": "STAR WARS: Galactic Racer™",
     "appid": "4078430",
-    "downloads": 77
+    "downloads": 78
   },
   {
     "name": "Probably Stolen",
@@ -1272,7 +1307,7 @@
   {
     "name": "PC Cafe Simulator",
     "appid": "3375990",
-    "downloads": 124
+    "downloads": 125
   },
   {
     "name": "Monster Hatcher",
@@ -1382,7 +1417,7 @@
   {
     "name": "Moon Sweepers",
     "appid": "5335510",
-    "downloads": 147
+    "downloads": 149
   },
   {
     "name": "Rosalie",
@@ -1522,7 +1557,7 @@
   {
     "name": "Brick by Brick: Tidy Up the Small Town!",
     "appid": "5228920",
-    "downloads": 29
+    "downloads": 30
   },
   {
     "name": "Blocky Miner",
@@ -1587,7 +1622,7 @@
   {
     "name": "Disney/Pixar Toy Story 3 Complete Edition",
     "appid": "4049180",
-    "downloads": 106
+    "downloads": 107
   },
   {
     "name": "Fire And Ashes",
@@ -1637,7 +1672,7 @@
   {
     "name": "PGA TOUR 2K25",
     "appid": "2385530",
-    "downloads": 64
+    "downloads": 65
   },
   {
     "name": "Chained Wheels",
@@ -1762,7 +1797,7 @@
   {
     "name": "Gear.Club Unlimited 3",
     "appid": "3659460",
-    "downloads": 114
+    "downloads": 115
   },
   {
     "name": "The Ember Guardian",
@@ -1882,7 +1917,7 @@
   {
     "name": "City Lights Love Bites Season 1 - The Reset",
     "appid": "4773840",
-    "downloads": 109
+    "downloads": 111
   },
   {
     "name": "Minecraft Dungeons II",
@@ -2122,7 +2157,7 @@
   {
     "name": "Eropsychosis: The Project Elysiara",
     "appid": "3464000",
-    "downloads": 64
+    "downloads": 65
   },
   {
     "name": "Blades & Battles",
@@ -2187,7 +2222,7 @@
   {
     "name": "Woman Simulator",
     "appid": "4072240",
-    "downloads": 45
+    "downloads": 46
   },
   {
     "name": "Garfield - Escape from Monday",
@@ -2432,7 +2467,7 @@
   {
     "name": "Train Sim World® 7",
     "appid": "4678800",
-    "downloads": 125
+    "downloads": 126
   },
   {
     "name": "Dumb Ways to Build",
@@ -3317,7 +3352,7 @@
   {
     "name": "Call of Duty®",
     "appid": "1938090",
-    "downloads": 2199
+    "downloads": 2213
   },
   {
     "name": "Wanderburg",
@@ -3367,7 +3402,7 @@
   {
     "name": "Retro Arcade Shop Simulator",
     "appid": "4010900",
-    "downloads": 40
+    "downloads": 41
   },
   {
     "name": "Siren's Well",
@@ -3402,7 +3437,7 @@
   {
     "name": "Halloween: The Game",
     "appid": "3219630",
-    "downloads": 182
+    "downloads": 183
   },
   {
     "name": "Little LUMI Model",
@@ -3607,7 +3642,7 @@
   {
     "name": "A College of Thirst & Claws",
     "appid": "2944560",
-    "downloads": 184
+    "downloads": 185
   },
   {
     "name": "FEED THE AI",
@@ -3662,7 +3697,7 @@
   {
     "name": "NBA 2K27",
     "appid": "4356430",
-    "downloads": 250
+    "downloads": 251
   },
   {
     "name": "LIFE EFFECT Survival",
@@ -4457,7 +4492,7 @@
   {
     "name": "CarX Drift Racing Online 2",
     "appid": "1826420",
-    "downloads": 89
+    "downloads": 90
   },
   {
     "name": "The Lord of the Rings: War in the North™ - Legacy Edition",
@@ -4467,7 +4502,7 @@
   {
     "name": "Mortal Shell II",
     "appid": "2584270",
-    "downloads": 338
+    "downloads": 339
   },
   {
     "name": "FD 27: Direct Your Football Club",
@@ -4882,7 +4917,7 @@
   {
     "name": "Sovereign Tower",
     "appid": "4113940",
-    "downloads": 31
+    "downloads": 32
   },
   {
     "name": "Red Masked Ronin: Desires and Shadows",
@@ -5227,7 +5262,7 @@
   {
     "name": "STAR WARS™ Empire at War: Gold Pack",
     "appid": "32470",
-    "downloads": 17
+    "downloads": 18
   },
   {
     "name": "Forsaken Realms: Vahrin's Call",
@@ -5727,7 +5762,7 @@
   {
     "name": "Sextates Manager",
     "appid": "4617060",
-    "downloads": 113
+    "downloads": 114
   },
   {
     "name": "KYOTO XANADU -the Blooming Phantom-",
@@ -5982,7 +6017,7 @@
   {
     "name": "Assassin's Creed Black Flag Resynced",
     "appid": "3751950",
-    "downloads": 1988
+    "downloads": 1990
   },
   {
     "name": "Pocket Pond",
@@ -6037,7 +6072,7 @@
   {
     "name": "Afternoon Affairs & Helpless Housewives",
     "appid": "4237210",
-    "downloads": 29
+    "downloads": 30
   },
   {
     "name": "Backrooms Lost Runners",
@@ -6487,7 +6522,7 @@
   {
     "name": "AICOMI",
     "appid": "4416880",
-    "downloads": 30
+    "downloads": 31
   },
   {
     "name": "Warrior of Lust",
@@ -6917,7 +6952,7 @@
   {
     "name": "God's Blessing On That Desire World!",
     "appid": "3633120",
-    "downloads": 30
+    "downloads": 31
   },
   {
     "name": "冰点之下",
@@ -7062,7 +7097,7 @@
   {
     "name": "007 First Light",
     "appid": "3768760",
-    "downloads": 4067
+    "downloads": 4071
   },
   {
     "name": "Black Hole Fishing",
@@ -7352,7 +7387,7 @@
   {
     "name": "Forza Horizon 6",
     "appid": "2483190",
-    "downloads": 5401
+    "downloads": 5406
   },
   {
     "name": "Before Closure",
@@ -7782,7 +7817,7 @@
   {
     "name": "Gamble With Your Friends",
     "appid": "3892270",
-    "downloads": 124
+    "downloads": 128
   },
   {
     "name": "Shards Of Solitude",
@@ -7857,7 +7892,7 @@
   {
     "name": "Invincible VS",
     "appid": "2353060",
-    "downloads": 96
+    "downloads": 97
   },
   {
     "name": "inKONBINI: One Store. Many Stories",
@@ -8127,7 +8162,7 @@
   {
     "name": "Mirai's Midnight Training",
     "appid": "4257850",
-    "downloads": 39
+    "downloads": 40
   },
   {
     "name": "Yunyun Syndrome!? Rhythm Psychosis",
@@ -8502,7 +8537,7 @@
   {
     "name": "REPLACED",
     "appid": "1663850",
-    "downloads": 78
+    "downloads": 79
   },
   {
     "name": "Windrose",
@@ -8612,7 +8647,7 @@
   {
     "name": "Resident Evil Requiem",
     "appid": "3764200",
-    "downloads": 2495
+    "downloads": 2500
   },
   {
     "name": "The House of Hikmah",
@@ -9082,7 +9117,7 @@
   {
     "name": "MR FARMBOY",
     "appid": "2795090",
-    "downloads": 5
+    "downloads": 6
   },
   {
     "name": "Screamer",
@@ -9137,7 +9172,7 @@
   {
     "name": "Crimson Desert",
     "appid": "3321460",
-    "downloads": 1714
+    "downloads": 1717
   },
   {
     "name": "Packing Life",
@@ -9152,7 +9187,7 @@
   {
     "name": "Call of Duty®: Modern Warfare® III",
     "appid": "3595270",
-    "downloads": 1154
+    "downloads": 1158
   },
   {
     "name": "DEATH STRANDING 2: ON THE BEACH",
@@ -9752,7 +9787,7 @@
   {
     "name": "Call of Duty®: Modern Warfare® 3 (2011)",
     "appid": "42680",
-    "downloads": 341
+    "downloads": 343
   },
   {
     "name": "Photography Agency",
@@ -10017,7 +10052,7 @@
   {
     "name": "Grand Theft Auto V Enhanced",
     "appid": "3240220",
-    "downloads": 1400
+    "downloads": 1402
   },
   {
     "name": "Bus Flipper Simulator",
@@ -10257,7 +10292,7 @@
   {
     "name": "REANIMAL",
     "appid": "2129530",
-    "downloads": 437
+    "downloads": 438
   },
   {
     "name": "Diablo II: Resurrected – Infernal Edition",
@@ -12372,7 +12407,7 @@
   {
     "name": "This Ain’t Even Poker, Ya Joker",
     "appid": "4038320",
-    "downloads": 4
+    "downloads": 5
   },
   {
     "name": "Alchemy Factory",
@@ -12402,7 +12437,7 @@
   {
     "name": "Fox Sex Farm",
     "appid": "3122920",
-    "downloads": 37
+    "downloads": 38
   },
   {
     "name": "Sword Mistress of the Dungeon Town",
@@ -12472,7 +12507,7 @@
   {
     "name": "Yakuza 0 Director's Cut",
     "appid": "2988580",
-    "downloads": 159
+    "downloads": 160
   },
   {
     "name": "Love Too Easily 2: Summer Pocha",
@@ -12487,7 +12522,7 @@
   {
     "name": "Battlefield™ 6",
     "appid": "2807960",
-    "downloads": 865
+    "downloads": 867
   },
   {
     "name": "Tingus Goose",
@@ -12852,7 +12887,7 @@
   {
     "name": "Five Hearts Under One Roof season 2",
     "appid": "3731020",
-    "downloads": 142
+    "downloads": 145
   },
   {
     "name": "Wretch: Divine Ascent",
@@ -12892,7 +12927,7 @@
   {
     "name": "Assetto Corsa Rally",
     "appid": "3917090",
-    "downloads": 111
+    "downloads": 112
   },
   {
     "name": "All Hands on Deck",
@@ -13167,7 +13202,7 @@
   {
     "name": "Need for Speed™ Heat",
     "appid": "1222680",
-    "downloads": 473
+    "downloads": 474
   },
   {
     "name": "Harvest Moon: Home Sweet Home Special Edition",
@@ -13397,7 +13432,7 @@
   {
     "name": "Plants vs. Zombies™: Replanted",
     "appid": "3654560",
-    "downloads": 210
+    "downloads": 212
   },
   {
     "name": "House Builder 2",
@@ -13507,7 +13542,7 @@
   {
     "name": "PowerWash Simulator 2",
     "appid": "2968420",
-    "downloads": 206
+    "downloads": 208
   },
   {
     "name": "BodyRecords",
@@ -13637,7 +13672,7 @@
   {
     "name": "Call of Duty®: Modern Warfare®",
     "appid": "2000950",
-    "downloads": 1000
+    "downloads": 1004
   },
   {
     "name": "Warside",
@@ -13747,7 +13782,7 @@
   {
     "name": "Trails in the Sky 1st Chapter",
     "appid": "3375780",
-    "downloads": 186
+    "downloads": 187
   },
   {
     "name": "Mohrta",
@@ -14057,7 +14092,7 @@
   {
     "name": "Little Nightmares III",
     "appid": "1392860",
-    "downloads": 382
+    "downloads": 383
   },
   {
     "name": "Curiosity",
@@ -14532,7 +14567,7 @@
   {
     "name": "SILENT HILL f",
     "appid": "2947440",
-    "downloads": 669
+    "downloads": 670
   },
   {
     "name": "Diner Bros 2",
@@ -14637,7 +14672,7 @@
   {
     "name": "Dying Light: The Beast",
     "appid": "3008130",
-    "downloads": 764
+    "downloads": 766
   },
   {
     "name": "Raining City: Millions Recollections",
@@ -14847,7 +14882,7 @@
   {
     "name": "Call of Duty®: Black Ops Cold War",
     "appid": "1985810",
-    "downloads": 548
+    "downloads": 550
   },
   {
     "name": "Ranch Farm and Store Simulator",
@@ -14987,12 +15022,12 @@
   {
     "name": "Hollow Knight: Silksong",
     "appid": "1030300",
-    "downloads": 330
+    "downloads": 331
   },
   {
     "name": "Cronos: The New Dawn",
     "appid": "2101960",
-    "downloads": 251
+    "downloads": 252
   },
   {
     "name": "東方虹龍洞 ～ Unconnected Marketeers.",
@@ -15207,7 +15242,7 @@
   {
     "name": "Call of Duty®: Modern Warfare® II",
     "appid": "3595230",
-    "downloads": 961
+    "downloads": 964
   },
   {
     "name": "Dead Space",
@@ -15722,7 +15757,7 @@
   {
     "name": "Sex Coach: Hot Yoga",
     "appid": "2432670",
-    "downloads": 88
+    "downloads": 89
   },
   {
     "name": "Getting Inside: Hentai Story",
@@ -15812,7 +15847,7 @@
   {
     "name": "Call of Duty: WWII",
     "appid": "476600",
-    "downloads": 491
+    "downloads": 492
   },
   {
     "name": "SEDAP! A Culinary Adventure",
@@ -15907,7 +15942,7 @@
   {
     "name": "The Daily Life of Serving Doll",
     "appid": "2651420",
-    "downloads": 48
+    "downloads": 49
   },
   {
     "name": "Middle Age Conquest",
@@ -16087,7 +16122,7 @@
   {
     "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
     "appid": "2928600",
-    "downloads": 728
+    "downloads": 730
   },
   {
     "name": "Monument Valley 3",
@@ -16457,7 +16492,7 @@
   {
     "name": "Upin & Ipin Universe",
     "appid": "3401920",
-    "downloads": 1300
+    "downloads": 1303
   },
   {
     "name": "ScootX",
@@ -16617,7 +16652,7 @@
   {
     "name": "Tropico 6",
     "appid": "492720",
-    "downloads": 116
+    "downloads": 117
   },
   {
     "name": "Deck of Haunts",
@@ -35687,7 +35722,7 @@
   {
     "name": "UNCHARTED™: Legacy of Thieves Collection",
     "appid": "1659420",
-    "downloads": 723
+    "downloads": 724
   },
   {
     "name": "Wang Yi - Officer Ticket / 王異使用券",
@@ -36577,7 +36612,7 @@
   {
     "name": "VA-11 Hall-A: Cyberpunk Bartender Action",
     "appid": "447530",
-    "downloads": 3
+    "downloads": 4
   },
   {
     "name": "Vampire Survivors: Ode to Castlevania",
@@ -36607,7 +36642,7 @@
   {
     "name": "WWE 2K25",
     "appid": "2878960",
-    "downloads": 658
+    "downloads": 660
   },
   {
     "name": "Wrestling Revolution 2D",
@@ -37357,7 +37392,7 @@
   {
     "name": "Wallpaper Engine",
     "appid": "431960",
-    "downloads": 1039
+    "downloads": 1043
   },
   {
     "name": "THE KING OF FIGHTERS XV",
@@ -37737,7 +37772,7 @@
   {
     "name": "Tom Clancy's Ghost Recon Future Soldier",
     "appid": "212630",
-    "downloads": 72
+    "downloads": 73
   },
   {
     "name": "The Dark Side of the Moon",
@@ -38437,7 +38472,7 @@
   {
     "name": "Travel through the adult game and build a harem",
     "appid": "2651530",
-    "downloads": 16
+    "downloads": 17
   },
   {
     "name": "VERLIES II",
@@ -38677,7 +38712,7 @@
   {
     "name": "The Witcher 3: Wild Hunt",
     "appid": "292030",
-    "downloads": 589
+    "downloads": 591
   },
   {
     "name": "YGGDRASILL",
@@ -39377,7 +39412,7 @@
   {
     "name": "Unravel Two",
     "appid": "1225570",
-    "downloads": 117
+    "downloads": 119
   },
   {
     "name": "Tokyo Necro",
@@ -40972,7 +41007,7 @@
   {
     "name": "The Uncertain: Light At The End",
     "appid": "925570",
-    "downloads": 2
+    "downloads": 3
   },
   {
     "name": "UNDERWARD",
@@ -41607,7 +41642,7 @@
   {
     "name": "VR Kanojo",
     "appid": "751440",
-    "downloads": 13
+    "downloads": 14
   },
   {
     "name": "VR: Vacate the Room",
@@ -42112,7 +42147,7 @@
   {
     "name": "Visage",
     "appid": "594330",
-    "downloads": 32
+    "downloads": 36
   },
   {
     "name": "Viking: Battle for Asgard",
@@ -42927,7 +42962,7 @@
   {
     "name": "The Wife Next Door",
     "appid": "2710480",
-    "downloads": 119
+    "downloads": 120
   },
   {
     "name": "The Guild 3",
@@ -43657,7 +43692,7 @@
   {
     "name": "The Forest",
     "appid": "242760",
-    "downloads": 175
+    "downloads": 176
   },
   {
     "name": "The Tape",
@@ -45287,7 +45322,7 @@
   {
     "name": "The Last of Us™ Part II Remastered",
     "appid": "2531310",
-    "downloads": 1057
+    "downloads": 1058
   },
   {
     "name": "Tower of Ardia",
@@ -45817,7 +45852,7 @@
   {
     "name": "The Last of Us™ Part I",
     "appid": "1888930",
-    "downloads": 981
+    "downloads": 982
   },
   {
     "name": "The Night Way Home | 帰り道",
@@ -47862,7 +47897,7 @@
   {
     "name": "The Isle",
     "appid": "376210",
-    "downloads": 110
+    "downloads": 111
   },
   {
     "name": "Traffic Jams",
@@ -53277,7 +53312,7 @@
   {
     "name": "Street Fighter X Tekken",
     "appid": "209120",
-    "downloads": 184
+    "downloads": 185
   },
   {
     "name": "Terra Nova: Strike Force Centauri",
@@ -53947,7 +53982,7 @@
   {
     "name": "Teamfight Manager",
     "appid": "1372810",
-    "downloads": 5
+    "downloads": 6
   },
   {
     "name": "Substance Painter 2019",
@@ -54777,7 +54812,7 @@
   {
     "name": "SummerAfterTenYears: Steam Edition",
     "appid": "2549000",
-    "downloads": 9
+    "downloads": 10
   },
   {
     "name": "Sweet Agents - Artbook 18+",
@@ -55577,7 +55612,7 @@
   {
     "name": "Sons Of The Forest",
     "appid": "1326470",
-    "downloads": 270
+    "downloads": 271
   },
   {
     "name": "SpaceDweller",
@@ -56297,7 +56332,7 @@
   {
     "name": "TEKKEN 8",
     "appid": "1778820",
-    "downloads": 2345
+    "downloads": 2351
   },
   {
     "name": "Star Advent",
@@ -56482,7 +56517,7 @@
   {
     "name": "Teardown",
     "appid": "1167630",
-    "downloads": 28
+    "downloads": 29
   },
   {
     "name": "Terra Memoria",
@@ -61107,7 +61142,7 @@
   {
     "name": "Aerofly FS 4 Flight Simulator",
     "appid": "1995890",
-    "downloads": 40
+    "downloads": 41
   },
   {
     "name": "ADVERSE",
@@ -62282,7 +62317,7 @@
   {
     "name": "A Way Out",
     "appid": "1222700",
-    "downloads": 392
+    "downloads": 393
   },
   {
     "name": "9-nine-:NewEpisode",
@@ -62772,7 +62807,7 @@
   {
     "name": "Alan Wake",
     "appid": "108710",
-    "downloads": 68
+    "downloads": 69
   },
   {
     "name": "Tank rush",
@@ -63577,7 +63612,7 @@
   {
     "name": "12250 Grand Theft Auto_ San Andreas",
     "appid": "12250",
-    "downloads": 229
+    "downloads": 230
   },
   {
     "name": "Snail Bob 2",
@@ -65982,7 +66017,7 @@
   {
     "name": "1BITDRAGON",
     "appid": "1864790",
-    "downloads": 0
+    "downloads": 1
   },
   {
     "name": "Above - VR",
@@ -69042,7 +69077,7 @@
   {
     "name": "American Truck Simulator",
     "appid": "270880",
-    "downloads": 81
+    "downloads": 82
   },
   {
     "name": "Among Us",
@@ -69602,7 +69637,7 @@
   {
     "name": "Sifu",
     "appid": "2138710",
-    "downloads": 261
+    "downloads": 262
   },
   {
     "name": "Airport Madness 3D: Volume 2",
@@ -71167,7 +71202,7 @@
   {
     "name": "Battlefield 4™ ",
     "appid": "1238860",
-    "downloads": 148
+    "downloads": 149
   },
   {
     "name": "Arco",
@@ -71487,7 +71522,7 @@
   {
     "name": "Assetto Corsa",
     "appid": "244210",
-    "downloads": 195
+    "downloads": 197
   },
   {
     "name": "Border Dungeon",
@@ -72052,7 +72087,7 @@
   {
     "name": "Bodycam",
     "appid": "2406770",
-    "downloads": 765
+    "downloads": 767
   },
   {
     "name": "Bean Battles",
@@ -72102,7 +72137,7 @@
   {
     "name": "Back 4 Blood",
     "appid": "924970",
-    "downloads": 41
+    "downloads": 42
   },
   {
     "name": "Bluey: The Videogame",
@@ -72657,7 +72692,7 @@
   {
     "name": "Assassin's Creed Shadows",
     "appid": "3159330",
-    "downloads": 1787
+    "downloads": 1788
   },
   {
     "name": "Blood Harvest 3",
@@ -73067,7 +73102,7 @@
   {
     "name": "Assetto Corsa EVO",
     "appid": "3058630",
-    "downloads": 203
+    "downloads": 204
   },
   {
     "name": "Baba Is You",
@@ -74082,7 +74117,7 @@
   {
     "name": "Attack on Titan 2 - A.O.T.2",
     "appid": "601050",
-    "downloads": 120
+    "downloads": 121
   },
   {
     "name": "Back to the Future: Ep 1 - It's About Time",
@@ -75382,7 +75417,7 @@
   {
     "name": "Black Myth: Wukong",
     "appid": "2358720",
-    "downloads": 2356
+    "downloads": 2360
   },
   {
     "name": "Battle Mages: Sign of Darkness",
@@ -76327,7 +76362,7 @@
   {
     "name": "Battlefield 2",
     "appid": "24860",
-    "downloads": 17
+    "downloads": 18
   },
   {
     "name": "BDSM Waifu",
@@ -76927,7 +76962,7 @@
   {
     "name": "Big Rumble Boxing: Creed Champions",
     "appid": "1278170",
-    "downloads": 14
+    "downloads": 15
   },
   {
     "name": "Bikini Tits",
@@ -77137,7 +77172,7 @@
   {
     "name": "Assetto Corsa Competizione",
     "appid": "805550",
-    "downloads": 153
+    "downloads": 154
   },
   {
     "name": "Aquaculture Land",
@@ -77332,7 +77367,7 @@
   {
     "name": "Assassin's Creed Syndicate",
     "appid": "368500",
-    "downloads": 175
+    "downloads": 176
   },
   {
     "name": "Black Reliquary",
@@ -77907,7 +77942,7 @@
   {
     "name": "Boxes",
     "appid": "2019810",
-    "downloads": 9
+    "downloads": 10
   },
   {
     "name": "Aquarium Designer",
@@ -78297,7 +78332,7 @@
   {
     "name": "Arma Reforger",
     "appid": "1874880",
-    "downloads": 114
+    "downloads": 115
   },
   {
     "name": "Buccaneers!",
@@ -78812,7 +78847,7 @@
   {
     "name": "Battlefield 3™ ",
     "appid": "1238820",
-    "downloads": 87
+    "downloads": 88
   },
   {
     "name": "BlazBlue: Chronophantasma Extend",
@@ -79027,7 +79062,7 @@
   {
     "name": "Assassin's Creed III Remastered",
     "appid": "911400",
-    "downloads": 147
+    "downloads": 148
   },
   {
     "name": "Blood Bowl: Legendary Edition",
@@ -79992,7 +80027,7 @@
   {
     "name": "Attack on Titan / A.O.T. Wings of Freedom",
     "appid": "449800",
-    "downloads": 97
+    "downloads": 98
   },
   {
     "name": "Armed with Wings: Rearmed",
@@ -80237,7 +80272,7 @@
   {
     "name": "Call of Duty: United Offensive",
     "appid": "2640",
-    "downloads": 58
+    "downloads": 59
   },
   {
     "name": "Cat Quest",
@@ -80267,7 +80302,7 @@
   {
     "name": "Call of Duty: World at War",
     "appid": "10090",
-    "downloads": 132
+    "downloads": 134
   },
   {
     "name": "Chimpact 1 - Chuck's Adventure",
@@ -80317,7 +80352,7 @@
   {
     "name": "Call of Duty 2",
     "appid": "2630",
-    "downloads": 94
+    "downloads": 95
   },
   {
     "name": "Choco Pixel 5",
@@ -80642,7 +80677,7 @@
   {
     "name": "Call of Duty (2003)",
     "appid": "2620",
-    "downloads": 65
+    "downloads": 67
   },
   {
     "name": "Call of Bitcoin",
@@ -80707,7 +80742,7 @@
   {
     "name": "Call of Duty: Black Ops II",
     "appid": "202970",
-    "downloads": 245
+    "downloads": 247
   },
   {
     "name": "Chip",
@@ -80792,7 +80827,7 @@
   {
     "name": "Call of Duty: Modern Warfare 2 (2009)",
     "appid": "10180",
-    "downloads": 185
+    "downloads": 187
   },
   {
     "name": "Celestial Raider",
@@ -80997,7 +81032,7 @@
   {
     "name": "Call of Duty: Infinite Warfare",
     "appid": "292730",
-    "downloads": 156
+    "downloads": 158
   },
   {
     "name": "Choice of Robots",
@@ -81727,7 +81762,7 @@
   {
     "name": "Call of Duty 4: Modern Warfare (2007)",
     "appid": "7940",
-    "downloads": 88
+    "downloads": 89
   },
   {
     "name": "CARNAGE OFFERING",
@@ -81762,7 +81797,7 @@
   {
     "name": "Call of Duty: Advanced Warfare",
     "appid": "209650",
-    "downloads": 168
+    "downloads": 169
   },
   {
     "name": "Carnage in Space: Ignition",
@@ -82262,7 +82297,7 @@
   {
     "name": "Call of Duty: Black Ops II - Zombies",
     "appid": "212910",
-    "downloads": 48
+    "downloads": 50
   },
   {
     "name": "Cadenza: Music, Betrayal and Death Collector's Edition",
@@ -82282,7 +82317,7 @@
   {
     "name": "Call of Duty: Modern Warfare Remastered (2017)",
     "appid": "393080",
-    "downloads": 311
+    "downloads": 312
   },
   {
     "name": "Cardfight!! Vanguard Dear Days",
@@ -82292,7 +82327,7 @@
   {
     "name": "Call of Duty 4: Modern Warfare",
     "appid": "7950",
-    "downloads": 82
+    "downloads": 83
   },
   {
     "name": "Cat's Kiss - ArtBook",
@@ -82362,7 +82397,7 @@
   {
     "name": "Call of Duty: Black Ops III",
     "appid": "311210",
-    "downloads": 271
+    "downloads": 274
   },
   {
     "name": "Card Age",
@@ -82722,7 +82757,7 @@
   {
     "name": "Call of Duty: Ghosts",
     "appid": "209160",
-    "downloads": 225
+    "downloads": 226
   },
   {
     "name": "Casual Sport Series: Tennis",
@@ -82852,7 +82887,7 @@
   {
     "name": "Call of Duty: Black Ops",
     "appid": "42700",
-    "downloads": 169
+    "downloads": 171
   },
   {
     "name": "Cauldrons of War - Barbarossa",
@@ -83207,7 +83242,7 @@
   {
     "name": "Cakewalk Sound Center",
     "appid": "352280",
-    "downloads": 1
+    "downloads": 2
   },
   {
     "name": "Can of Wormholes",
@@ -84017,7 +84052,7 @@
   {
     "name": "DELTARUNE",
     "appid": "1671210",
-    "downloads": 83
+    "downloads": 84
   },
   {
     "name": "Derpy Conga",
@@ -84187,7 +84222,7 @@
   {
     "name": "Dead Island Riptide Definitive Edition",
     "appid": "383180",
-    "downloads": 28
+    "downloads": 29
   },
   {
     "name": "Cities XL Platinum",
@@ -84517,7 +84552,7 @@
   {
     "name": "Dead Island 2",
     "appid": "934700",
-    "downloads": 140
+    "downloads": 141
   },
   {
     "name": "Desktop Dungeons",
@@ -85687,7 +85722,7 @@
   {
     "name": "Clair Obscur: Expedition 33",
     "appid": "1903340",
-    "downloads": 759
+    "downloads": 760
   },
   {
     "name": "Desktop Farm Remastered",
@@ -85792,7 +85827,7 @@
   {
     "name": "Dead Island",
     "appid": "91310",
-    "downloads": 13
+    "downloads": 14
   },
   {
     "name": "Devilish Lady Doctor - A Night of Domination and Seduction -",
@@ -85897,7 +85932,7 @@
   {
     "name": "Dead Island Definitive Edition",
     "appid": "383150",
-    "downloads": 30
+    "downloads": 31
   },
   {
     "name": "Deathly Dangerous",
@@ -86292,7 +86327,7 @@
   {
     "name": "Crosshair X",
     "appid": "1366800",
-    "downloads": 56
+    "downloads": 57
   },
   {
     "name": "Dead Island: Epidemic",
@@ -86317,7 +86352,7 @@
   {
     "name": "Devil May Cry 5",
     "appid": "601150",
-    "downloads": 393
+    "downloads": 394
   },
   {
     "name": "Deep Inside",
@@ -87077,7 +87112,7 @@
   {
     "name": "Dead Island Riptide",
     "appid": "216250",
-    "downloads": 4
+    "downloads": 5
   },
   {
     "name": "Dandelions in the Sky OST + Artbook",
@@ -88482,7 +88517,7 @@
   {
     "name": "Cities: Skylines",
     "appid": "255710",
-    "downloads": 114
+    "downloads": 115
   },
   {
     "name": "Death Park 2",
@@ -89932,7 +89967,7 @@
   {
     "name": "Cyberpunk 2077",
     "appid": "1091500",
-    "downloads": 1939
+    "downloads": 1943
   },
   {
     "name": "Cobalt Core",
@@ -91307,7 +91342,7 @@
   {
     "name": "Command & Conquer 3: Kane's Wrath™",
     "appid": "24810",
-    "downloads": 25
+    "downloads": 26
   },
   {
     "name": "Cygnus Enterprises",
@@ -92967,7 +93002,7 @@
   {
     "name": "Dying Light_ Bad Blood",
     "appid": "766370",
-    "downloads": 40
+    "downloads": 41
   },
   {
     "name": "Dude Simulator 2",
@@ -94482,7 +94517,7 @@
   {
     "name": "DRAGON BALL: Sparking! ZERO",
     "appid": "1790600",
-    "downloads": 779
+    "downloads": 780
   },
   {
     "name": "Dragon Age™ II - Legacy",
@@ -97012,7 +97047,7 @@
   {
     "name": "Dying Light",
     "appid": "239140",
-    "downloads": 176
+    "downloads": 178
   },
   {
     "name": "Drift Of The Hill",
@@ -97912,7 +97947,7 @@
   {
     "name": "Dying Light 2: Reloaded Edition",
     "appid": "534380",
-    "downloads": 301
+    "downloads": 303
   },
   {
     "name": "Drunk Woman",
@@ -99477,7 +99512,7 @@
   {
     "name": "Geometry Dash",
     "appid": "322170",
-    "downloads": 79
+    "downloads": 80
   },
   {
     "name": "Escape the Ayurok",
@@ -100052,7 +100087,7 @@
   {
     "name": "Farming Simulator 25",
     "appid": "2300320",
-    "downloads": 383
+    "downloads": 384
   },
   {
     "name": "Fruit Arranger",
@@ -100137,7 +100172,7 @@
   {
     "name": "Far Cry 5",
     "appid": "552520",
-    "downloads": 273
+    "downloads": 274
   },
   {
     "name": "Football Simulator",
@@ -100192,7 +100227,7 @@
   {
     "name": "Five Hearts Under One Roof",
     "appid": "3021100",
-    "downloads": 94
+    "downloads": 96
   },
   {
     "name": "Extremely Powerful Capybaras",
@@ -100612,7 +100647,7 @@
   {
     "name": "Far Cry 4",
     "appid": "298110",
-    "downloads": 127
+    "downloads": 128
   },
   {
     "name": "Farmer's Dynasty",
@@ -104047,7 +104082,7 @@
   {
     "name": "Ghost of Tsushima DIRECTOR'S CUT",
     "appid": "2215430",
-    "downloads": 1901
+    "downloads": 1902
   },
   {
     "name": "GLASS - Frina",
@@ -105522,7 +105557,7 @@
   {
     "name": "Five Nights at Freddy's 4",
     "appid": "388090",
-    "downloads": 15
+    "downloads": 16
   },
   {
     "name": "GigaBash",
@@ -105987,7 +106022,7 @@
   {
     "name": "Far Cry Primal",
     "appid": "371660",
-    "downloads": 89
+    "downloads": 90
   },
   {
     "name": "FREAKHUNTER",
@@ -106562,7 +106597,7 @@
   {
     "name": "FIFA 22",
     "appid": "1506830",
-    "downloads": 219
+    "downloads": 221
   },
   {
     "name": "Fort Solis - 1 Year Anniversary Digital Goodies",
@@ -106692,7 +106727,7 @@
   {
     "name": "Fate/Samurai Remnant",
     "appid": "1902690",
-    "downloads": 33
+    "downloads": 37
   },
   {
     "name": "Fences 4",
@@ -106787,7 +106822,7 @@
   {
     "name": "Far Cry New Dawn",
     "appid": "939960",
-    "downloads": 77
+    "downloads": 78
   },
   {
     "name": "Geo",
@@ -108227,7 +108262,7 @@
   {
     "name": "Euro Truck Simulator 2",
     "appid": "227300",
-    "downloads": 514
+    "downloads": 516
   },
   {
     "name": "Fairy Tale Mysteries 2: The Beanstalk",
@@ -108422,7 +108457,7 @@
   {
     "name": "Far Cry® 3",
     "appid": "220240",
-    "downloads": 115
+    "downloads": 116
   },
   {
     "name": "Gachi Dash",
@@ -109552,7 +109587,7 @@
   {
     "name": "Horizon Zero Dawn™ Remastered",
     "appid": "2561580",
-    "downloads": 346
+    "downloads": 348
   },
   {
     "name": "Gunvolt Chronicles: Luminous Avenger iX",
@@ -110227,7 +110262,7 @@
   {
     "name": "HITMAN World of Assassination",
     "appid": "1659040",
-    "downloads": 635
+    "downloads": 636
   },
   {
     "name": "Goblin Conqueror",
@@ -111862,7 +111897,7 @@
   {
     "name": "God of War Ragnarök",
     "appid": "2322010",
-    "downloads": 1976
+    "downloads": 1978
   },
   {
     "name": "Hacker Simulator",
@@ -112467,7 +112502,7 @@
   {
     "name": "Horizon Zero Dawn™ Complete Edition",
     "appid": "1151640",
-    "downloads": 177
+    "downloads": 178
   },
   {
     "name": "GravNewton",
@@ -115637,7 +115672,7 @@
   {
     "name": "Grand Theft Auto: Vice City - The Definitive Edition",
     "appid": "1546990",
-    "downloads": 110
+    "downloads": 113
   },
   {
     "name": "Hentai Sweet Girls - Artbook 18+",
@@ -118257,7 +118292,7 @@
   {
     "name": "Grand Theft Auto V Legacy",
     "appid": "271590",
-    "downloads": 479
+    "downloads": 481
   },
   {
     "name": "Hentai Shooter 3D: Christmas Party",
@@ -118777,7 +118812,7 @@
   {
     "name": "Into the Dead: Our Darkest Days",
     "appid": "2239710",
-    "downloads": 122
+    "downloads": 123
   },
   {
     "name": "Infinite Skyline",
@@ -123837,7 +123872,7 @@
   {
     "name": "Marvel’s Spider-Man Remastered",
     "appid": "1817070",
-    "downloads": 1333
+    "downloads": 1334
   },
   {
     "name": "IMAZE.EXE 2",
@@ -123922,7 +123957,7 @@
   {
     "name": "Koi x Shin Ai Kanojo",
     "appid": "2242710",
-    "downloads": 1
+    "downloads": 2
   },
   {
     "name": "Klaroro - Abyss of the Soul",
@@ -124912,7 +124947,7 @@
   {
     "name": "Left 4 Dead 2",
     "appid": "550",
-    "downloads": 350
+    "downloads": 353
   },
   {
     "name": "Love Potion",
@@ -125177,7 +125212,7 @@
   {
     "name": "Medal of Honor(TM) Single Player",
     "appid": "47790",
-    "downloads": 47
+    "downloads": 48
   },
   {
     "name": "Island Time",
@@ -125547,7 +125582,7 @@
   {
     "name": "Medal of Honor™: Above and Beyond",
     "appid": "1402320",
-    "downloads": 15
+    "downloads": 16
   },
   {
     "name": "Kerbal Space Program 2",
@@ -127942,7 +127977,7 @@
   {
     "name": "I Wanna Fuck my Mom's Best Friend",
     "appid": "3067200",
-    "downloads": 16
+    "downloads": 17
   },
   {
     "name": "Math Hero",
@@ -128382,7 +128417,7 @@
   {
     "name": "Marvel's Spider-Man 2",
     "appid": "2651280",
-    "downloads": 3024
+    "downloads": 3032
   },
   {
     "name": "Lord of the Click 3",
@@ -129317,7 +129352,7 @@
   {
     "name": "Medal of Honor_ Airborne",
     "appid": "24840",
-    "downloads": 12
+    "downloads": 13
   },
   {
     "name": "MeiQi 2020",
@@ -134042,7 +134077,7 @@
   {
     "name": "MiSide",
     "appid": "2527500",
-    "downloads": 48
+    "downloads": 49
   },
   {
     "name": "Mineirinho Director's Cut",
@@ -134687,7 +134722,7 @@
   {
     "name": "Mortal Kombat 1",
     "appid": "1971870",
-    "downloads": 340
+    "downloads": 341
   },
   {
     "name": "Mohism",
@@ -137427,7 +137462,7 @@
   {
     "name": "Mortal Kombat X",
     "appid": "307780",
-    "downloads": 71
+    "downloads": 72
   },
   {
     "name": "Metro Awakening",
@@ -137952,7 +137987,7 @@
   {
     "name": "Mommy Sensei: Horny Homework",
     "appid": "2434670",
-    "downloads": 2
+    "downloads": 3
   },
   {
     "name": "Monster Rampage VR",
@@ -138077,7 +138112,7 @@
   {
     "name": "METAL SLUG 3",
     "appid": "250180",
-    "downloads": 24
+    "downloads": 26
   },
   {
     "name": "Monster 3",
@@ -138177,7 +138212,7 @@
   {
     "name": "ONE PIECE: PIRATE WARRIORS 4",
     "appid": "1089090",
-    "downloads": 302
+    "downloads": 303
   },
   {
     "name": "Paper Battlefield",
@@ -138982,7 +139017,7 @@
   {
     "name": "Overcooked",
     "appid": "448510",
-    "downloads": 28
+    "downloads": 29
   },
   {
     "name": "Near Death Experience",
@@ -140412,7 +140447,7 @@
   {
     "name": "Overcooked! All You Can Eat",
     "appid": "1243830",
-    "downloads": 111
+    "downloads": 112
   },
   {
     "name": "Naked Story (Sports Festival Ver)",
@@ -141102,7 +141137,7 @@
   {
     "name": "NARUTO: Ultimate Ninja STORM",
     "appid": "495140",
-    "downloads": 165
+    "downloads": 166
   },
   {
     "name": "Old School FOTD",
@@ -141537,7 +141572,7 @@
   {
     "name": "Outlast",
     "appid": "238320",
-    "downloads": 139
+    "downloads": 140
   },
   {
     "name": "ParanormalHK",
@@ -144007,7 +144042,7 @@
   {
     "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst",
     "appid": "234670",
-    "downloads": 133
+    "downloads": 134
   },
   {
     "name": "Numberline 2",
@@ -144417,7 +144452,7 @@
   {
     "name": "Outlast 2",
     "appid": "414700",
-    "downloads": 177
+    "downloads": 178
   },
   {
     "name": "Nyasha",
@@ -144882,7 +144917,7 @@
   {
     "name": "NieR:Automata™",
     "appid": "524220",
-    "downloads": 133
+    "downloads": 134
   },
   {
     "name": "New Home_ Medieval Village",
@@ -145097,7 +145132,7 @@
   {
     "name": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
     "appid": "1020790",
-    "downloads": 584
+    "downloads": 587
   },
   {
     "name": "Nerobi",
@@ -145157,7 +145192,7 @@
   {
     "name": "Overcooked! 2",
     "appid": "728880",
-    "downloads": 141
+    "downloads": 142
   },
   {
     "name": "Paranormal Night Shift",
@@ -146997,7 +147032,7 @@
   {
     "name": "NINJA GAIDEN 3: Razor's Edge [NINJA GAIDEN: Master Collection]",
     "appid": "1369760",
-    "downloads": 39
+    "downloads": 40
   },
   {
     "name": "Orcs Must Die!",
@@ -147792,7 +147827,7 @@
   {
     "name": "RuneScape: Dragonwilds",
     "appid": "1374490",
-    "downloads": 183
+    "downloads": 184
   },
   {
     "name": "Radio Commander",
@@ -148247,7 +148282,7 @@
   {
     "name": "Resident Evil 7 Biohazard",
     "appid": "418370",
-    "downloads": 356
+    "downloads": 358
   },
   {
     "name": "Perfect Gold",
@@ -149527,7 +149562,7 @@
   {
     "name": "Resident Evil 3",
     "appid": "952060",
-    "downloads": 409
+    "downloads": 411
   },
   {
     "name": "Richard & Alice",
@@ -150462,7 +150497,7 @@
   {
     "name": "RESONANCE OF FATE™/END OF ETERNITY™ 4K/HD EDITION",
     "appid": "645730",
-    "downloads": 9
+    "downloads": 10
   },
   {
     "name": "Resonance chain",
@@ -153267,7 +153302,7 @@
   {
     "name": "Red Dead Redemption 2",
     "appid": "1174180",
-    "downloads": 1603
+    "downloads": 1607
   },
   {
     "name": "Picontier",
@@ -153307,7 +153342,7 @@
   {
     "name": "Rytmik Ultimate",
     "appid": "375840",
-    "downloads": 0
+    "downloads": 1
   },
   {
     "name": "Remnant Records",
@@ -153832,7 +153867,7 @@
   {
     "name": "Resident Evil Village",
     "appid": "1196590",
-    "downloads": 436
+    "downloads": 438
   },
   {
     "name": "Raywin",
@@ -154197,7 +154232,7 @@
   {
     "name": "Resident Evil 2",
     "appid": "883710",
-    "downloads": 519
+    "downloads": 520
   },
   {
     "name": "Rhapsody: A Musical Adventure - Digital Art Book",
@@ -155032,7 +155067,7 @@
   {
     "name": "Rise of the Tomb Raider",
     "appid": "391220",
-    "downloads": 243
+    "downloads": 244
   },
   {
     "name": "Puffin Planes",
@@ -155772,7 +155807,7 @@
   {
     "name": "Resident Evil 6",
     "appid": "221040",
-    "downloads": 194
+    "downloads": 195
   },
   {
     "name": "Rust - Staging Branch",
@@ -156012,7 +156047,7 @@
   {
     "name": "PROTOTYPE 2",
     "appid": "115320",
-    "downloads": 188
+    "downloads": 189
   },
   {
     "name": "Return to abyss 重返深渊",
@@ -156592,7 +156627,7 @@
   {
     "name": "Resident Evil 5",
     "appid": "21690",
-    "downloads": 153
+    "downloads": 154
   },
   {
     "name": "RWBY: Arrowfell",
@@ -157417,7 +157452,7 @@
   {
     "name": "PAYDAY 3",
     "appid": "1272080",
-    "downloads": 200
+    "downloads": 201
   },
   {
     "name": "Pichi Girl",
@@ -158107,7 +158142,7 @@
   {
     "name": "Resident Evil 4",
     "appid": "2050650",
-    "downloads": 971
+    "downloads": 973
   },
   {
     "name": "Red Orchestra: Ostfront 41-45",
@@ -158647,7 +158682,7 @@
   {
     "name": "Prince of Persia The Lost Crown",
     "appid": "2751000",
-    "downloads": 68
+    "downloads": 69
   },
   {
     "name": "Princess Sera adventures",
@@ -159762,7 +159797,7 @@
   {
     "name": "STAR WARS Jedi: Fallen Order™",
     "appid": "1172380",
-    "downloads": 183
+    "downloads": 184
   },
   {
     "name": "SPyGirl-01",
@@ -160657,7 +160692,7 @@
   {
     "name": "Sekiro™: Shadows Die Twice",
     "appid": "814380",
-    "downloads": 550
+    "downloads": 551
   },
   {
     "name": "Seven Bullets Zombie Apocalypse",
@@ -162572,7 +162607,7 @@
   {
     "name": "Shadow of the Tomb Raider",
     "appid": "750920",
-    "downloads": 162
+    "downloads": 164
   },
   {
     "name": "Sakura Bunny Girls",
@@ -163247,7 +163282,7 @@
   {
     "name": "Schedule I",
     "appid": "3164500",
-    "downloads": 410
+    "downloads": 411
   },
   {
     "name": "SAMURAI MAIDEN",
